@@ -4,7 +4,7 @@ I'm a Software Engineer @ [**Accenture**](https://www.accenture.com) (Custom Eng
 Before that I was a Software UI Engineer @ [**Reekoh**](https://www.reekoh.com) (Product Engineering), an industrial IoT integration platform acquired by Autodesk.
 I have a Bachelor's degree in Information Technology from the Technological University of the Philippines.
 
-### 🛠️ Currently building an AI product with
+### 🛠️ Currently building AI native applications with
 
 ![Python](https://img.shields.io/badge/-Python-334155?style=flat&logo=python&logoColor=white)&nbsp;
 ![FastAPI](https://img.shields.io/badge/-FastAPI-334155?style=flat&logo=fastapi&logoColor=white)&nbsp;
