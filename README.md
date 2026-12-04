@@ -8,7 +8,7 @@ I have a Bachelor's degree in Information Technology from the Technological Univ
 
 ![Python](https://img.shields.io/badge/-Python-334155?style=flat&logo=python&logoColor=white)&nbsp;
 ![FastAPI](https://img.shields.io/badge/-FastAPI-334155?style=flat&logo=fastapi&logoColor=white)&nbsp;
-![Pydantic AI](https://img.shields.io/badge/-Pydantic_AI-334155?style=flat&logo=pydantic&logoColor=white)&nbsp;
+![PydanticAI](https://img.shields.io/badge/-Pydantic_AI-334155?style=flat&logo=pydantic&logoColor=white)&nbsp;
 ![Logfire](https://img.shields.io/badge/-Logfire-334155?style=flat&logo=pydantic&logoColor=white)&nbsp;
 ![TypeScript](https://img.shields.io/badge/-TypeScript-334155?style=flat&logo=typescript&logoColor=white)&nbsp;
 ![React](https://img.shields.io/badge/-React-334155?style=flat&logo=react&logoColor=white)&nbsp;
